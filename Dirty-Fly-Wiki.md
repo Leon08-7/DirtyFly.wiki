@@ -80,8 +80,6 @@ Desarrollar un videojuego 2D funcional de tipo *endless runner* / arcade inspira
 - **Gestión de Proyecto:** Control de versiones con **GitHub** y planificación de tareas/cronograma en **Notion**.
 ```[cite: 9.2]
 
-*(Cuando hagas clic en **Save Page**, copiá la URL de esa página de la Wiki para ponerla en el `README.md`).*
-
 ---
 
 ### 2. Para `README.md` (en la raíz del proyecto)
