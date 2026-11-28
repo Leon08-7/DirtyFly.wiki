@@ -102,12 +102,5 @@ Videojuego 2D de destreza y supervivencia urbana (*endless runner* / arcade) ins
 ## Documentación del proyecto
 - **Propuesta formal en la Wiki:** [Ver Propuesta del Proyecto - Dirty Fly](https://github.com/TU_USUARIO/TU_REPOSITORIO/wiki/Propuesta-del-Proyecto---Dirty-Fly)
 
-## Cómo clonar y ejecutar el proyecto
-
 ### Requisitos previos
 - **JDK 17** o superior instalado y configurado en el sistema.
-
-### Clonar el repositorio
-```bash
-git clone [https://github.com/TU_USUARIO/TU_REPOSITORIO.git](https://github.com/TU_USUARIO/TU_REPOSITORIO.git)
-cd TU_REPOSITORIO
